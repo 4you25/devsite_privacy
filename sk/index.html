@@ -20,69 +20,70 @@
 </head>
 <body>
     <header>
-        <nav class="navbar navbar-expand-sm navbar-dark bg-dark fixed-top">
-            <div class="container">
-                <a class="navbar-brand" href="#">Moje aplikácie</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarNav">
-                    <ul class="navbar-nav ms-auto">
-                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Pravidlá ochrany súkromia</a></li>
-                        <li class="nav-item"><a class="nav-link" href="../en/index.html" lang="en">English</a></li>
+        <nav>
+            <div>
+                <a href="#">Moje Aplikácie</a>
+                <div>
+                    <ul>
+                        <li><a aria-current="page" href="#">Zásady ochrany súkromia</a></li>
+                        <li><a href="../index.html" lang="en">English</a></li>
                     </ul>
                 </div>
             </div>
         </nav>
     </header>
 
-    <main class="container py-4">
-        <div class="p-4 mb-4 bg-light rounded-3">
-            <h1 class="display-6 fw-bold">Pravidlá ochrany súkromia</h1>
-            <p class="lead">Táto stránka popisuje, ako spracúvam údaje používané na webe a v aplikáciách.</p>
+    <main>
+        <div>
+            <h1>Zásady ochrany súkromia</h1>
+            <p>Tento dokument vysvetľuje, ako spracúvam, používam a chránim osobné údaje v mojej mobilnej aplikácii a na tejto webovej stránke.</p>
         </div>
 
-        <div class="card shadow-sm">
-            <div class="card-body">
-                <h2 class="h5">1. Úvod</h2>
-                <p>Táto ochrana súkromia popisuje osobné údaje, ktoré zbieram pri používaní tejto stránky a služieb súvisiacich s mojimi mobilnými aplikáciami.</p>
+        <div>
+            <div>
+                <h2>1. Úvod</h2>
+                <p>Rešpektujem vaše súkromie a zaväzujem sa chrániť vaše osobné údaje. Tieto zásady opisujú, aké údaje aplikácia zhromažďuje, na aký účel ich používa a ako ich zabezpečuje.</p>
 
-                <h2 class="h5 mt-4">2. Údaje, ktoré môžu byť zhromažďované</h2>
-                <p>Na tejto stránke sa nepoužívajú žiadne formuláre na priame zadávanie osobných údajov. Ak však použijem analytické nástroje, môžu byť zhromažďované anonymné údaje o návštevníkoch, ako sú:</p>
+                <h2>2. Údaje, ktoré môžu byť spracúvané</h2>
+                <p>V závislosti od spôsobu používania aplikácie sa môžu spracúvať nasledujúce údaje:</p>
                 <ul>
-                    <li>IP adresa</li>
-                    <li>informácie o prehliadači a zariadení</li>
-                    <li>navštívené stránky a čas načítania</li>
+                    <li><strong>Údaje o účte:</strong> Pri prihlásení prostredníctvom služieb tretích strán (Google Sign-In, Apple Sign-In alebo Firebase Authentication) spracúvam základné profilové údaje (e-mailovú adresu, identifikátor účtu) pre zaistenie bezpečnosti účtu a správu používateľského profilu.</li>
+                    <li><strong>Údaje o polohe:</strong> S vaším výslovným súhlasom môže aplikácia použiť polohu zariadenia (GPS) alebo manuálne vybraný región na zobrazenie relevantných udalostí v blízkosti a zasielanie upozornení v danom regióne. Prístup k polohe môžete kedykoľvek povoliť, odoprieť alebo zmeniť v nastaveniach svojho zariadenia.</li>
+                    <li><strong>Push notifikácie:</strong> S vaším súhlasom aplikácia odosiela notifikácie o udalostiach na základe vami zvolených kategórií a regiónu. Notifikácie je možné kedykoľvek vypnúť v nastaveniach zariadenia.</li>
+                    <li><strong>Aktivita v aplikácii:</strong> Údaje o vytvorených udalostiach, obľúbených kategóriách alebo nastaveniach uložených prostredníctvom služby Firebase Firestore pre správne fungovanie aplikácie.</li>
                 </ul>
 
-                <h2 class="h5 mt-4">3. Cookies a podobné technológie</h2>
-                <p>Stránka môže používať cookies na zabezpečenie základnej funkčnosti a lepšej používateľskej skúsenosti. Cookies sú malé textové súbory uložené vo vašom prehliadači.</p>
+                <h2>3. Súbory cookie a podobné technológie</h2>
+                <p>Tento web môže používať súbory cookie alebo základné lokálne úložisko na zabezpečenie funkčnosti a lepšieho používateľského zážitku. Súbory cookie sú malé textové súbory uložené vo vašom prehliadači.</p>
 
-                <h2 class="h5 mt-4">4. Tretie strany</h2>
-                <p>Moje aplikácie môžu obsahovať odkazy na služby tretích strán. Tieto služby majú vlastné zásady ochrany súkromia a ja za ich spracovanie údajov nezodpovedám.</p>
-
-                <h2 class="h5 mt-4">5. Účel spracovania údajov</h2>
+                <h2>4. Tretie strany a služby</h2>
+                <p>Aplikácia využíva overené služby tretích strán na zabezpečenie kľúčových funkcií:</p>
                 <ul>
-                    <li>zlepšenie funkčnosti webu</li>
-                    <li>analýza návštevnosti</li>
-                    <li>správa obsahu a bezpečnosti stránky</li>
+                    <li><strong>Firebase (Google):</strong> Slúži na bezpečnú autentifikáciu používateľov (Firebase Auth), správu databázy (Firestore) a backendovú infraštruktúru.</li>
+                    <li><strong>Apple & Google:</strong> Slúžia na overenie identity pri prihlasovaní ("Sign in with Apple", "Sign in with Google").</li>
                 </ul>
+                <p>Tieto služby spracúvajú údaje podľa vlastných zásad ochrany súkromia.</p>
 
-                <h2 class="h5 mt-4">6. Kontakty</h2>
-                <p>Ak máte otázky týkajúce sa ochrany súkromia, môžete ma kontaktovať cez email <a href="mailto:mosat.marek2@gmail.com">mosat.marek2@gmail.com</a>.</p>
+                <h2>5. Uchovávanie údajov a vymazanie účtu</h2>
+                <p>Vaše údaje sú uchovávané po dobu, kým je váš účet aktívny. Máte právo kedykoľvek požiadať o vymazanie svojho účtu a všetkých súvisiacich osobných údajov.</p>
+                <p>Účet môžete vymazať priamo v nastaveniach aplikácie alebo odoslaním žiadosti cez samostatnú <a href="https://4you25.github.io/eventPulse_clean/" target="_blank" rel="noopener noreferrer">stránku pre vymazanie účtu</a>.</p>
 
-                <h2 class="h5 mt-4">7. Aktualizácie</h2>
-                <p>Tieto pravidlá ochrany súkromia môžem čas od času aktualizovať. Odporúčam skontrolovať túto stránku pri každej väčšej zmene.</p>
+                <h2>6. Vaše práva (GDPR)</h2>
+                <p>Podľa nariadenia GDPR máte právo na prístup k svojim osobným údajom, ich opravu, prenos, vymazanie alebo obmedzenie spracúvania.</p>
+
+                <h2>7. Kontakt</h2>
+                <p>Ak máte akékoľvek otázky týkajúce sa ochrany súkromia alebo spracovania údajov, môžete ma kontaktovať e-mailom na <a href="mailto:mosat.marek2@gmail.com">mosat.marek2@gmail.com</a>.</p>
+
+                <h2>8. Aktualizácie</h2>
+                <p>Tieto zásady ochrany súkromia sa môžu občas aktualizovať. Odporúčam túto stránku skontrolovať pri vykonaní významných zmien.</p>
             </div>
         </div>
     </main>
 
-    <footer class="border-top footer text-muted bg-light">
-        <div class="container text-center">
-            &copy; 2026 - Moje mobilné aplikácie - <a href="#">Pravidlá ochrany súkromia</a>
+    <footer>
+        <div>
+            © 2026 - My Mobile Apps - <a href="#">Zásady ochrany súkromia</a>
         </div>
     </footer>
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ENjdO4Dr2bkBIFxQpeoHgTLw7P0MXNg0R8H6+OGU5Y0Z6Yf0xQ3KS4LkP37v3up4" crossorigin="anonymous"></script>
 </body>
 </html>
